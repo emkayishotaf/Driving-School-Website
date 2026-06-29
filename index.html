@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>People's Choice Driving Academy | Trusted K53 Training Free State</title>
+  <meta name="description" content="Accredited K53 driving school in Botshabelo, Bloemfontein, and Thaba Nchu. High pass rates, patient instructors, and premium lessons for Code 8, 10, and 14. Your success is our reputation.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <p><i class="fa-solid fa-award text-amber"></i> Botshabelo's top-rated driving academy. Affordable K53 package options available now. <a href="#calculator" class="bar-link">View Local Rates <i class="fa-solid fa-arrow-right"></i></a></p>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="logo-link">
+        <svg class="logo-icon" viewBox="0 0 100 100" width="40" height="40">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="url(#logo-grad)" stroke-width="6"/>
+          <!-- Laurel Wreath Style Elements -->
+          <path d="M22 65 C18 55 18 40 28 28 C34 22 42 20 42 20" fill="none" stroke="url(#logo-grad)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M78 65 C82 55 82 40 72 28 C66 22 58 20 58 20" fill="none" stroke="url(#logo-grad)" stroke-width="4" stroke-linecap="round"/>
+          <!-- Steering wheel details -->
+          <circle cx="50" cy="52" r="15" fill="none" stroke="url(#logo-grad)" stroke-width="5"/>
+          <line x1="50" y1="20" x2="50" y2="37" stroke="url(#logo-grad)" stroke-width="6"/>
+          <line x1="22" y1="67" x2="40" y2="58" stroke="url(#logo-grad)" stroke-width="6"/>
+          <line x1="78" y1="67" x2="60" y2="58" stroke="url(#logo-grad)" stroke-width="6"/>
+          <!-- Center Star representing People's Choice -->
+          <polygon points="50,47 52,51 57,51 53,54 55,58 50,55 45,58 47,54 43,51 48,51" fill="#f59e0b" />
+          <defs>
+            <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#dc2626" />
+              <stop offset="100%" stop-color="#1d4ed8" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">People's <span class="text-gradient">Choice</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#codes" class="nav-link">K53 License Codes</a></li>
+          <li><a href="#calculator" class="nav-link">Rates Calculator</a></li>
+          <li><a href="#quiz" class="nav-link">K53 Practice Quiz</a></li>
+          <li><a href="#testimonials" class="nav-link">Success Stories</a></li>
+          <li><a href="#faqs" class="nav-link">FAQ & DLTC Guide</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-cta-mobile">
+          <a href="#booking" class="btn btn-primary btn-full text-center">Book Lesson</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-primary d-none-mobile">Book Lesson</a>
+        <button class="mobile-toggle-btn" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="container hero-container grid grid-2">
+      <div class="hero-content">
+        <div class="badge-container">
+          <span class="badge badge-accent"><i class="fa-solid fa-award text-amber"></i> Voted People's Choice</span>
+          <span class="badge badge-success"><i class="fa-solid fa-check text-green"></i> Local K53 Accredited</span>
+        </div>
+        <h1 class="hero-title">
+          The Trusted Choice<br>
+          For K53 <span class="text-gradient">Success.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Free State's leading driving academy. Learn to drive safely, defensively, and confidently in Botshabelo, Bloemfontein, and Thaba Nchu. Highly patient instructors dedicated to your first-time pass.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-primary btn-lg"><i class="fa-solid fa-calendar-check"></i> Book Your First Lesson</a>
+          <a href="#calculator" class="btn btn-outline btn-lg"><i class="fa-solid fa-calculator"></i> Calculate Pricing</a>
+        </div>
+        <div class="hero-stats grid grid-3">
+          <div class="stat-item">
+            <span class="stat-num" id="stat-instructors">8+</span>
+            <span class="stat-label">Patient Instructors</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-students">5k+</span>
+            <span class="stat-label">Licensed Graduates</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-branches">3</span>
+            <span class="stat-label">Local Branches</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-media-wrapper">
+        <div class="hero-blob"></div>
+        <div class="hero-image-card">
+          <img src="assets/hero_driving.png" alt="Volkswagen Polo driving school training vehicle on a beautiful South African highway with scenic views" class="hero-img">
+          <div class="floating-card info-card-1">
+            <div class="icon-box bg-gold-translucent"><i class="fa-solid fa-car text-amber"></i></div>
+            <div class="card-details">
+              <h4>Accredited K53 Fleet</h4>
+              <p>Well-maintained dual-control cars</p>
+            </div>
+          </div>
+          <div class="floating-card info-card-2">
+            <div class="icon-box bg-green-translucent"><i class="fa-solid fa-shield-halved text-green"></i></div>
+            <div class="card-details">
+              <h4>Safety First</h4>
+              <p>Fully insured training routes</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wave-divider">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,57.05,18.3,80.7,24.16,140,38.83,206.49,67.27,321.39,56.44Z" fill="#111827"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- K53 License Codes Info Section -->
+  <section class="codes-section section-padding" id="codes">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Accredited Programs</span>
+        <h2 class="section-title">Our License Training Codes</h2>
+        <p class="section-description">We provide high-standard practical training and assistance at local DLTC testing stations for various vehicle codes.</p>
+      </div>
+
+      <div class="codes-grid grid grid-3">
+        <!-- Code 8 Card -->
+        <div class="code-card">
+          <div class="code-badge">Code 8 (B / EB)</div>
+          <div class="code-icon"><i class="fa-solid fa-car-side"></i></div>
+          <h3>Light Motor Vehicles</h3>
+          <p class="code-desc">Learn to drive and park light passenger cars. Ideal for personal transport. Master the alley docking and parallel parking yards.</p>
+          <ul class="code-features">
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Manual & Automatic vehicle options</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Parallel & Alley Docking tutorials</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> 3-Point Turn & Incline Starts</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Local route mock tests</li>
+          </ul>
+          <div class="code-footer">
+            <span class="price-indicator">From <strong>R200</strong> / lesson</span>
+            <a href="#calculator" class="btn btn-outline btn-sm btn-full text-center select-code-btn" data-code="code8">Select & Calculate</a>
+          </div>
+        </div>
+
+        <!-- Code 10 Card -->
+        <div class="code-card featured-card">
+          <div class="popular-ribbon">Most Popular</div>
+          <div class="code-badge bg-amber text-dark">Code 10 (C1)</div>
+          <div class="code-icon text-amber"><i class="fa-solid fa-truck"></i></div>
+          <h3>Heavy Motor Vehicles</h3>
+          <p class="code-desc">Required for rigid trucks up to 16,000kg. Highly popular for transport, logistics, and ambulance employment.</p>
+          <ul class="code-features">
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Certified C1 rigid trucks</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Complete yard reversing training</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Patient instruction on clutch/brakes</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Vehicle hire for Botshabelo DLTC</li>
+          </ul>
+          <div class="code-footer">
+            <span class="price-indicator text-light">From <strong>R250</strong> / lesson</span>
+            <a href="#calculator" class="btn btn-primary btn-sm btn-full text-center select-code-btn" data-code="code10">Select & Calculate</a>
+          </div>
+        </div>
+
+        <!-- Code 14 Card -->
+        <div class="code-card">
+          <div class="code-badge">Code 14 (EC)</div>
+          <div class="code-icon"><i class="fa-solid fa-truck-moving"></i></div>
+          <h3>Heavy Articulated Vehicles</h3>
+          <p class="code-desc">For heavy articulated truck-and-trailers. Develop professional long-haul cargo skills and unlock logistics employment.</p>
+          <ul class="code-features">
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Articulated trailer backing maneuvers</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Professional heavy-vehicle controls</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> Coupling and uncoupling tutorials</li>
+            <li><i class="fa-solid fa-circle-check text-amber"></i> PrDP support & advice</li>
+          </ul>
+          <div class="code-footer">
+            <span class="price-indicator">From <strong>R400</strong> / lesson</span>
+            <a href="#calculator" class="btn btn-outline btn-sm btn-full text-center select-code-btn" data-code="code14">Select & Calculate</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Calculator & Package Builder Section -->
+  <section class="calculator-section section-padding bg-darker" id="calculator">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Accurate Estimates</span>
+        <h2 class="section-title">Local Package Builder</h2>
+        <p class="section-description">Calculate your training costs based on your required license, preferred number of hours, and custom K53 prep extras.</p>
+      </div>
+
+      <div class="calculator-wrapper grid grid-5-4">
+        <!-- Interactive Controls Card -->
+        <div class="calc-panel calc-controls-panel">
+          <h3 class="panel-heading"><i class="fa-solid fa-sliders text-amber"></i> Select Lesson Options</h3>
+          
+          <!-- Step 1: Select License Code -->
+          <div class="control-group">
+            <label class="group-label">1. Select Driving License Code</label>
+            <div class="code-selectors-container">
+              <div class="code-option-card active" data-value="code8-manual">
+                <i class="fa-solid fa-car"></i>
+                <div class="option-details">
+                  <span class="option-title">Code 8 Manual</span>
+                  <span class="option-rate">R200 / Lesson</span>
+                </div>
+              </div>
+              <div class="code-option-card" data-value="code8-auto">
+                <i class="fa-solid fa-car-side"></i>
+                <div class="option-details">
+                  <span class="option-title">Code 8 Auto</span>
+                  <span class="option-rate">R220 / Lesson</span>
+                </div>
+              </div>
+              <div class="code-option-card" data-value="code10">
+                <i class="fa-solid fa-truck"></i>
+                <div class="option-details">
+                  <span class="option-title">Code 10 C1</span>
+                  <span class="option-rate">R250 / Lesson</span>
+                </div>
+              </div>
+              <div class="code-option-card" data-value="code14">
+                <i class="fa-solid fa-truck-moving"></i>
+                <div class="option-details">
+                  <span class="option-title">Code 14 EC</span>
+                  <span class="option-rate">R400 / Lesson</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Slider for Lessons count -->
+          <div class="control-group">
+            <div class="slider-header">
+              <label class="group-label">2. Select Number of Lessons</label>
+              <span class="lesson-counter-badge"><span id="lesson-count-val">10</span> Lessons</span>
+            </div>
+            <p class="slider-hint">Highly recommended: 10 lessons for intermediate drivers; 20+ lessons for absolute beginners.</p>
+            <div class="slider-container">
+              <input type="range" id="lesson-slider" min="1" max="30" value="10" class="custom-slider">
+              <div class="slider-ticks">
+                <span>1</span>
+                <span>5</span>
+                <span>10</span>
+                <span>15</span>
+                <span>20</span>
+                <span>25</span>
+                <span>30</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Addons checkboxes -->
+          <div class="control-group">
+            <label class="group-label">3. Add K53 Extras</label>
+            <div class="addon-checkboxes">
+              
+              <div class="addon-card" id="addon-learners-card">
+                <label class="addon-label-wrapper">
+                  <input type="checkbox" id="addon-learners" class="addon-checkbox">
+                  <span class="custom-checkbox-marker"></span>
+                  <div class="addon-text">
+                    <span class="addon-name">K53 Learner's Theory Class</span>
+                    <span class="addon-desc">Comprehensive test book & classroom preparatory test.</span>
+                  </div>
+                  <span class="addon-price">+R300</span>
+                </label>
+              </div>
+
+              <div class="addon-card" id="addon-carhire-card">
+                <label class="addon-label-wrapper">
+                  <input type="checkbox" id="addon-carhire" class="addon-checkbox">
+                  <span class="custom-checkbox-marker"></span>
+                  <div class="addon-text">
+                    <span class="addon-name">DLTC Test-Day Vehicle Hire</span>
+                    <span class="addon-desc">We rent the truck/car to you at the testing centre for your practical test.</span>
+                  </div>
+                  <span class="addon-price">+R650</span>
+                </label>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Bill Invoice Summary Panel -->
+        <div class="calc-panel calc-summary-panel">
+          <div class="invoice-wrapper">
+            <h3 class="invoice-heading">People's Choice Estimate</h3>
+            <p class="invoice-subtext">Issued on: <span id="invoice-date">29 Jun 2026</span></p>
+            
+            <div class="invoice-divider"></div>
+            
+            <table class="invoice-table">
+              <thead>
+                <tr>
+                  <th>Description</th>
+                  <th class="text-right">Total</th>
+                </tr>
+              </thead>
+              <tbody id="invoice-items">
+                <!-- Dynamically generated items -->
+                <tr>
+                  <td>Code 8 Manual (10 Lessons)</td>
+                  <td class="text-right">R2,000.00</td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <div class="invoice-divider"></div>
+            
+            <div class="invoice-discount-row d-none" id="discount-row">
+              <span>Package Multi-Lesson Discount (10%)</span>
+              <span class="discount-val text-green text-right">-R200.00</span>
+            </div>
+
+            <div class="invoice-total-row">
+              <span class="total-label">Grand Total (ZAR)</span>
+              <span class="total-amount" id="grand-total">R2,000.00</span>
+            </div>
+            
+            <p class="vat-info">Pricing includes VAT. Excludes DLTC booking fees paid directly to the traffic department.</p>
+
+            <a href="#booking" class="btn btn-primary btn-lg btn-full text-center invoice-cta-btn" id="apply-package-btn">
+              Apply This Package <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- K53 Practice Quiz Section -->
+  <section class="quiz-section section-padding" id="quiz">
+    <div class="container grid grid-2">
+      <div class="quiz-intro-content">
+        <span class="section-tag">Are you test-ready?</span>
+        <h2 class="section-title">People's Choice K53 Quiz</h2>
+        <p class="section-subtitle">
+          Test your knowledge of South African road rules, traffic signs, and basic vehicle controls before scheduling your official test at the DLTC.
+        </p>
+        <div class="quiz-guide-bullets">
+          <div class="guide-bullet">
+            <div class="bullet-icon bg-gold-translucent"><i class="fa-solid fa-book-open text-amber"></i></div>
+            <div class="bullet-text">
+              <h4>Official K53 Standard</h4>
+              <p>Questions reflect current rules of the road and defensive driving principles.</p>
+            </div>
+          </div>
+          <div class="guide-bullet">
+            <div class="bullet-icon bg-green-translucent"><i class="fa-solid fa-circle-question text-green"></i></div>
+            <div class="bullet-text">
+              <h4>Instant Explanations</h4>
+              <p>Learn why answers are correct under strict defensive driving rules.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Quiz UI -->
+      <div class="quiz-card-wrapper" id="quiz-card-container">
+        <!-- Start State -->
+        <div class="quiz-state-card active" id="quiz-start-state">
+          <div class="quiz-badge-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Take the Challenge</h3>
+          <p>This challenge contains 5 randomly selected questions. You need 4 out of 5 to pass this module.</p>
+          <button class="btn btn-primary btn-lg btn-full" id="start-quiz-btn">Start Mini-Quiz <i class="fa-solid fa-play"></i></button>
+        </div>
+
+        <!-- Question State (will be dynamically populated but has template skeleton) -->
+        <div class="quiz-state-card" id="quiz-question-state">
+          <div class="quiz-progress-bar-wrapper">
+            <div class="quiz-progress-header">
+              <span>Question <span id="current-q-num">1</span> of 5</span>
+              <span>Score: <span id="current-quiz-score">0</span></span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" id="quiz-progress-fill" style="width: 20%;"></div>
+            </div>
+          </div>
+          
+          <h4 class="quiz-question-text" id="question-text">What is the general speed limit on national freeways in South Africa?</h4>
+          
+          <div class="quiz-options-list" id="options-container">
+            <!-- Dynamically populated buttons -->
+          </div>
+          
+          <div class="quiz-feedback-box d-none" id="quiz-feedback">
+            <p class="feedback-status"><span id="feedback-icon"></span> <span id="feedback-title">Correct!</span></p>
+            <p class="feedback-text" id="feedback-explanation">Standard limit on national highways is 120km/h unless indicated otherwise by signs.</p>
+            <button class="btn btn-primary btn-sm" id="next-question-btn">Next Question <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Results State -->
+        <div class="quiz-state-card" id="quiz-results-state">
+          <div class="quiz-badge-icon" id="results-icon"><i class="fa-solid fa-trophy text-amber"></i></div>
+          <h3 id="results-title">Congratulations! You Passed!</h3>
+          <div class="score-circle">
+            <span class="score-number" id="final-score-val">5/5</span>
+            <span class="score-label">Correct</span>
+          </div>
+          <p id="results-summary">Excellent! You are highly familiar with the K53 framework. Start practical lessons today to practice these in a real car.</p>
+          
+          <div class="results-actions grid grid-2">
+            <button class="btn btn-outline" id="restart-quiz-btn"><i class="fa-solid fa-rotate-left"></i> Restart</button>
+            <a href="#booking" class="btn btn-primary text-center d-flex justify-center align-center" id="quiz-book-now"><i class="fa-solid fa-calendar-check mr-2"></i> Book Lesson</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Testimonials & Success Stories -->
+  <section class="testimonials-section section-padding bg-darker" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Success Stories</span>
+        <h2 class="section-title">The People's Choice Graduates</h2>
+        <p class="section-description">Read how our local Free State graduates achieved their driver's licenses with help from our patient instructors.</p>
+      </div>
+
+      <div class="testimonial-carousel-wrapper">
+        <div class="testimonial-track-container">
+          <div class="testimonial-card active" data-index="0">
+            <div class="student-profile">
+              <img src="assets/happy_graduate.png" alt="Happy graduate holding driver's license certificate, wearing a warm smile" class="student-img">
+              <div class="student-info">
+                <h4>Lerato Nkomo</h4>
+                <p class="student-location">Section H, Botshabelo</p>
+                <div class="license-obtained">Code 10 (C1 Truck) • 12 Lessons</div>
+              </div>
+            </div>
+            <div class="stars-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote class="testimonial-quote">
+              "People's Choice is really the best in Botshabelo! Instructor Sipho was extremely patient and showed me all the reference points for truck reversing maneuvers. Passed my Code 10 first time at the Botshabelo DLTC!"
+            </blockquote>
+          </div>
+
+          <div class="testimonial-card" data-index="1">
+            <div class="student-profile">
+              <div class="student-avatar-placeholder">KL</div>
+              <div class="student-info">
+                <h4>Keabetswe Lemo</h4>
+                <p class="student-location">Thaba Nchu</p>
+                <div class="license-obtained">Code 8 Manual • 15 Lessons</div>
+              </div>
+            </div>
+            <div class="stars-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote class="testimonial-quote">
+              "Being an absolute beginner, I was very nervous. But the instructors at People's Choice made me feel so comfortable. They pick you up and drop you off after lessons. The parallel parking tutorial made it click. Thank you guys!"
+            </blockquote>
+          </div>
+
+          <div class="testimonial-card" data-index="2">
+            <div class="student-profile">
+              <div class="student-avatar-placeholder">CD</div>
+              <div class="student-info">
+                <h4>Charlize du Plessis</h4>
+                <p class="student-location">Bloemfontein Central</p>
+                <div class="license-obtained">Code 8 Automatic • 10 Lessons</div>
+              </div>
+            </div>
+            <div class="stars-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote class="testimonial-quote">
+              "Professional service and simple booking system! I booked a 10-lesson package and added their automatic car hire for my test day at the Lengau testing centre in Bloemfontein. A perfect experience from start to finish."
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn btn-prev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="carousel-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+          </div>
+          <button class="carousel-btn btn-next" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Booking Engine Wizard -->
+  <section class="booking-section section-padding" id="booking">
+    <div class="container grid grid-2">
+      <div class="booking-details-sidebar">
+        <span class="section-tag">Quick Booking</span>
+        <h2 class="section-title">Schedule Your Training</h2>
+        <p class="section-subtitle">Reserve your training blocks. Pick your license code and nearest branch, and our booking engine will assign your dedicated instructor.</p>
+        
+        <div class="booking-steps-timeline">
+          <div class="timeline-step">
+            <div class="step-number">1</div>
+            <div class="step-meta">
+              <h4>Choose Options</h4>
+              <p>Apply our estimated calculator package or build custom preferences.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="step-number">2</div>
+            <div class="step-meta">
+              <h4>Choose Dates & Branch</h4>
+              <p>Select your nearest driving academy branch and convenient date.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="step-number">3</div>
+            <div class="step-meta">
+              <h4>Callback Confirmation</h4>
+              <p>Our coordinator calls you in 15 minutes to organize lessons and pickups.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Booking Interactive Form -->
+      <div class="booking-form-container">
+        <form class="booking-wizard-form" id="booking-wizard">
+          <h3 class="form-title">Enter Training Details</h3>
+          
+          <div class="form-grid grid grid-2">
+            <div class="form-field">
+              <label for="book-name">Full Name *</label>
+              <div class="input-wrapper">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="book-name" required placeholder="Lethabo Mokoena">
+              </div>
+            </div>
+            
+            <div class="form-field">
+              <label for="book-phone">WhatsApp Number *</label>
+              <div class="input-wrapper">
+                <i class="fa-brands fa-whatsapp"></i>
+                <input type="tel" id="book-phone" required placeholder="082 123 4567">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="book-email">Email Address *</label>
+            <div class="input-wrapper">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" id="book-email" required placeholder="lethabo@gmail.com">
+            </div>
+          </div>
+
+          <div class="form-grid grid grid-2">
+            <div class="form-field">
+              <label for="book-code">Training Code *</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-list-check"></i>
+                <select id="book-code" required>
+                  <option value="code8-manual">Code 8 Manual (Car)</option>
+                  <option value="code8-auto">Code 8 Automatic (Car)</option>
+                  <option value="code10">Code 10 Heavy (C1 Truck)</option>
+                  <option value="code14">Code 14 Extra Heavy (EC Trailer)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="book-branch">Nearest Branch *</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-location-dot"></i>
+                <select id="book-branch" required>
+                  <option value="botshabelo">Botshabelo (Main Office)</option>
+                  <option value="bloemfontein">Bloemfontein CBD</option>
+                  <option value="thabanchu">Thaba Nchu Office</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grid grid grid-2">
+            <div class="form-field">
+              <label for="book-lessons">Lessons Count</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-hashtag"></i>
+                <input type="number" id="book-lessons" min="1" max="30" value="10">
+              </div>
+            </div>
+            
+            <div class="form-field">
+              <label for="book-start-date">Preferred Start Date *</label>
+              <div class="input-wrapper">
+                <i class="fa-regular fa-calendar"></i>
+                <input type="date" id="book-start-date" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-field checkbox-field">
+            <label class="form-checkbox-label">
+              <input type="checkbox" id="book-accept-terms" required checked>
+              <span class="custom-checkbox-marker"></span>
+              <span class="checkbox-text-info">I agree to receive booking updates on WhatsApp and agree to the 24-hour lesson cancellation policy.</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-full text-center submit-booking-btn">
+            Submit Booking Request <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Confirmation Modal Receipt -->
+  <div class="modal-backdrop d-none" id="booking-modal">
+    <div class="receipt-modal-card">
+      <div class="receipt-success-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h2>Booking Request Received</h2>
+      <p class="receipt-status-text">Your booking details have been sent to our Free State scheduling coordinators.</p>
+      
+      <div class="receipt-details">
+        <h4 class="receipt-divider-title">Booking Summary</h4>
+        <div class="receipt-row">
+          <span>Client Name:</span>
+          <strong id="receipt-name">Lethabo Mokoena</strong>
+        </div>
+        <div class="receipt-row">
+          <span>License Selected:</span>
+          <strong id="receipt-code">Code 8 Manual</strong>
+        </div>
+        <div class="receipt-row">
+          <span>Branch Location:</span>
+          <strong id="receipt-branch">Botshabelo (Main Office)</strong>
+        </div>
+        <div class="receipt-row">
+          <span>Lessons Count:</span>
+          <strong id="receipt-lessons">10 Hours</strong>
+        </div>
+        <div class="receipt-row">
+          <span>Estimated Total:</span>
+          <strong id="receipt-total" class="text-amber">R2,000.00</strong>
+        </div>
+        <div class="receipt-row">
+          <span>Scheduled Start:</span>
+          <strong id="receipt-date">02 July 2026</strong>
+        </div>
+      </div>
+
+      <div class="receipt-next-steps">
+        <h5>What happens next?</h5>
+        <ul>
+          <li><i class="fa-solid fa-phone text-green"></i> A People's Choice coordinator will call you in <strong>15 minutes</strong> to confirm.</li>
+          <li><i class="fa-solid fa-envelope-open-text text-amber"></i> A confirmation copy has been sent to your email address.</li>
+          <li><i class="fa-solid fa-location-arrow text-green"></i> Your pickup point (home or school) will be verified by the coordinator.</li>
+        </ul>
+      </div>
+
+      <button class="btn btn-primary btn-lg btn-full Close-modal-btn" id="close-booking-modal-btn">Awesome, Thanks!</button>
+    </div>
+  </div>
+
+  <!-- FAQ and K53 DLTC Guide Section -->
+  <section class="faqs-section section-padding" id="faqs">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Accredited Guide</span>
+        <h2 class="section-title">DLTC Guide & FAQ</h2>
+        <p class="section-description">Navigating traffic departments (DLTCs) in Free State can be confusing. Here is what you need to know before your test.</p>
+      </div>
+
+      <div class="faqs-layout grid grid-2">
+        <!-- FAQ Accordion -->
+        <div class="faq-accordion-wrapper">
+          <h3>Common Questions</h3>
+          
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>What do I need to bring for my Learner's License test?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="accordion-content">
+              <p>You need: Your original Green South African ID book / Smart Card ID (or valid passport), 2 black-and-white passport-sized photographs, the booking fee (around R150 depending on DLTC), and a completed LL1 application form. You must also pass the eye test on site.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>How does the K53 practical yard test work?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="accordion-content">
+              <p>The yard test comprises pre-trip vehicle inspections (checking lights, tires, wiper blades, oil levels) followed by standard parking maneuvers (alley docking, parallel parking, three-point turn, and hill start). You have a 20-minute limit and are graded on control, observation, and collisions with obstacles.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>Can I switch from manual to automatic lessons?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="accordion-content">
+              <p>Yes, you can! However, please note that if you pass your driving test in an automatic vehicle, your license will restrict you to driving automatic vehicles only. Passing in a manual vehicle allows you to drive both manual and automatic cars.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+              <span>What is the 2-second following distance rule?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="accordion-content">
+              <p>Under K53 guidelines, you must maintain a following distance of at least 2 seconds behind the vehicle ahead. This increases to 3-4 seconds in rainy, foggy, or night driving conditions to ensure safety.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- DLTC checklist card -->
+        <div class="dltc-info-card">
+          <h3><i class="fa-solid fa-clipboard-list text-amber"></i> DLTC Test Day Checklist</h3>
+          <p>Avoid getting turned away at the traffic department on your test day. Make sure you check off these items:</p>
+          
+          <div class="checklist-items-wrapper">
+            <div class="check-item">
+              <i class="fa-solid fa-square-check text-green"></i>
+              <div>
+                <strong>Valid Learner's License</strong>
+                <p>Ensure it has not expired. Bring the original certificate.</p>
+              </div>
+            </div>
+            <div class="check-item">
+              <i class="fa-solid fa-square-check text-green"></i>
+              <div>
+                <strong>Original Smart Card ID / ID Book</strong>
+                <p>Must be valid and matching your learner's records.</p>
+              </div>
+            </div>
+            <div class="check-item">
+              <i class="fa-solid fa-square-check text-green"></i>
+              <div>
+                <strong>Roadworthy Test Vehicle</strong>
+                <p>The vehicle must have L-plates visible, working indicators, pristine lights, and a valid license disk. (We suggest hiring one of our academy cars for guaranteed compliance).</p>
+              </div>
+            </div>
+            <div class="check-item">
+              <i class="fa-solid fa-square-check text-green"></i>
+              <div>
+                <strong>DLTC Issuing Fee (ZAR)</strong>
+                <p>Bring cash or card for the card issuing fee (ranges between R140 and R250 depending on province) once you pass.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="nat-link-box">
+            <p>Ready to book your official test? Register online with the national traffic department portal:</p>
+            <a href="https://online.natis.gov.za" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-full text-center">
+              Go to NaTIS Online Booking Portal <i class="fa-solid fa-external-link"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Branch Location Footer details -->
+  <footer class="footer-wrapper" id="contact">
+    <div class="container footer-grid grid grid-4">
+      <div class="footer-brand-col">
+        <a href="#home" class="logo mb-4">
+          <svg class="logo-icon" viewBox="0 0 100 100" width="30" height="30">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="#2563eb" stroke-width="6"/>
+            <!-- Laurel Wreath Style Elements -->
+            <path d="M22 65 C18 55 18 40 28 28 C34 22 42 20 42 20" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+            <path d="M78 65 C82 55 82 40 72 28 C66 22 58 20 58 20" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+            <!-- Steering wheel details -->
+            <circle cx="50" cy="52" r="15" fill="none" stroke="#2563eb" stroke-width="5"/>
+            <line x1="50" y1="20" x2="50" y2="37" stroke="#2563eb" stroke-width="6"/>
+            <line x1="22" y1="67" x2="40" y2="58" stroke="#2563eb" stroke-width="6"/>
+            <line x1="78" y1="67" x2="60" y2="58" stroke="#2563eb" stroke-width="6"/>
+            <!-- Center Star -->
+            <polygon points="50,47 52,51 57,51 53,54 55,58 50,55 45,58 47,54 43,51 48,51" fill="#f59e0b" />
+          </svg>
+          <span class="logo-text">People's <span class="text-amber">Choice</span></span>
+        </a>
+        <p class="brand-pitch">Mangaung and Botshabelo's choice driving academy. Building safe, defensive, and K53-compliant drivers since 2018.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Academy Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#codes">License Codes</a></li>
+          <li><a href="#calculator">Price Calculator</a></li>
+          <li><a href="#quiz">K53 Practice Quiz</a></li>
+          <li><a href="#booking">Book Lessons</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-branches-col">
+        <h4>Our Branches</h4>
+        <ul>
+          <li><strong>Botshabelo (HQ):</strong> Section F, Botshabelo (near Amohelang School)</li>
+          <li><strong>Bloemfontein:</strong> Charlotte Maxeke St, CBD, Bloemfontein</li>
+          <li><strong>Thaba Nchu:</strong> Pin Street, Thaba Nchu</li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h4>Get In Touch</h4>
+        <ul class="contact-methods">
+          <li><i class="fa-solid fa-phone text-amber"></i> +27 (0)51 534 8291</li>
+          <li><i class="fa-solid fa-envelope text-amber"></i> info@peopleschoicedriving.co.za</li>
+          <li><i class="fa-solid fa-clock text-amber"></i> Mon-Fri: 08:00 - 17:00</li>
+        </ul>
+        <div class="callout-box bg-gold-translucent mt-4">
+          <p class="callout-text"><strong>Need quick help?</strong> WhatsApp our team for instant replies.</p>
+          <a href="https://wa.me/27825557821" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm btn-full text-center">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container d-flex justify-between align-center flex-direction-mobile">
+        <p class="copyright">&copy; 2026 People's Choice Driving Academy. All Rights Reserved. Accreditations in K53 Standards.</p>
+        <ul class="bottom-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
